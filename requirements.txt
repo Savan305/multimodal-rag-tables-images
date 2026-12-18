@@ -1,0 +1,29 @@
+# ---- Backend (FastAPI) ----
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.9
+pydantic-settings>=2.5
+python-dotenv>=1.0
+
+# ---- Frontend (Streamlit) ----
+streamlit>=1.40
+requests>=2.32
+
+# ---- Document processing ----
+PyMuPDF>=1.24.14
+pandas>=2.2.3
+Pillow>=11.0
+pytesseract>=0.3.13
+
+# ---- Vector database ----
+chromadb>=1.0
+
+# ---- LLM / embedding providers (backend developer decides) ----
+# Uncomment only what you actually use. All are optional.
+# sentence-transformers>=3.0   # local embeddings (large: installs PyTorch)
+# openai>=1.50                 # OpenAI or OpenAI-compatible APIs
+# ollama>=0.3                  # local models, no paid API
+
+# ---- Testing ----
+pytest>=8.0
