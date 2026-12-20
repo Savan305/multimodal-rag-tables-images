@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Runtime data: databases, vectors, uploads, generated images and tables
+data/
+chroma/
+chroma_db/
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary and editor files
+tmp/
+temp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# NOTE: sample_documents/ and evaluation/ (questions, scripts, results) ARE committed on purpose.
